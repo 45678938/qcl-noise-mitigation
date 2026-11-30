@@ -137,7 +137,6 @@ python -m jupyterlab notebooks/01_quickstart_zh.ipynb
 - [论文全部结果图](docs/FIGURE_GALLERY.md)
 - [复现范围与方法](docs/REPRODUCIBILITY.md)
 - [比特顺序、旋转符号及缩放约定](docs/NUMERICAL_NOTES.md)
-- [GitHub 上传指南](docs/GITHUB_UPLOAD.md)
 
 测试命令：`python -m pytest -q`；源文件校验：`python scripts/verify_sources.py`。本次完整环境中 30 项测试全部通过，无跳过项。
 

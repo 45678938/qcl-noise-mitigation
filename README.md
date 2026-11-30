@@ -148,7 +148,6 @@ tests/                 Numerical, simulator, noise, and integrity checks
 - [Reproduction guide / 复现指南](docs/REPRODUCIBILITY.md)
 - [Numerical conventions / 数值约定](docs/NUMERICAL_NOTES.md)
 - [Paper figure gallery / 论文图集](docs/FIGURE_GALLERY.md)
-- [Upload guide / 上传指南](docs/GITHUB_UPLOAD.md)
 
 ## Tests and citation
 

@@ -1,0 +1,32 @@
+[
+  {
+    "path": "notebooks/original/d.ipynb",
+    "source_name": "d.ipynb",
+    "sha256": "a666349264f4ef07fb535e170ddb5a590f7e4a28aa16e6acdbfc9fef0c46d952",
+    "bytes": 7773
+  },
+  {
+    "path": "notebooks/original/QCL-improved.ipynb",
+    "source_name": "QCL-improved.ipynb",
+    "sha256": "44724b725b4a9e86fac372c5ae43004eb3e424b199bf39733a06944363360f0b",
+    "bytes": 39823
+  },
+  {
+    "path": "notebooks/original/3qubit-Ising .ipynb",
+    "source_name": "3qubit-Ising .ipynb",
+    "sha256": "455cbf294054213a39e0a6b5314b38b4cc97423da223c75f4062c0a996874959",
+    "bytes": 28400
+  },
+  {
+    "path": "notebooks/original/3qubit-Heisenberg.ipynb",
+    "source_name": "3qubit-Heisenberg.ipynb",
+    "sha256": "5efdb8fbe3bf816eeccd294cb0b71c4bc328d70c5e4de5bf0e775ee454478abd",
+    "bytes": 22492
+  },
+  {
+    "path": "paper/qcl.pdf",
+    "source_name": "qcl.pdf",
+    "sha256": "2e7a9ade7eb19f307689c4ce6f7dc4dc9818a1ccee3b6ed29acc0d87a0737fdb",
+    "bytes": 3381784
+  }
+]

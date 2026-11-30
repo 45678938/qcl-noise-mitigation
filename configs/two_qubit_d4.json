@@ -1,0 +1,6 @@
+{
+  "steps": 4, "delta": 0.1, "depth": 3,
+  "samples": 200, "test_samples": 101,
+  "restarts": 3, "maxiter": 1000, "maxfun": 10000,
+  "seed": 0, "entangler_policy": "unitary_phase"
+}

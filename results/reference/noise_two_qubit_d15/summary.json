@@ -1,0 +1,77 @@
+{
+  "x": 0.3,
+  "seed": 0,
+  "source": {
+    "type": "new_two_qubit_fit",
+    "config": {
+      "steps": 15,
+      "delta": 0.1,
+      "depth": 3,
+      "samples": 200,
+      "test_samples": 101,
+      "restarts": 3,
+      "maxiter": 1000,
+      "maxfun": 10000,
+      "seed": 0,
+      "entangler_policy": "unitary_phase"
+    },
+    "theta": [
+      1.6031377586583377,
+      1.5982102769272892,
+      0.9986350273926066,
+      0.5150167405798698,
+      3.879567108703152,
+      5.212165556708059,
+      4.743934782939906,
+      2.5953158532970284,
+      6.414213459068674,
+      6.906698420256756,
+      4.307222790863648,
+      4.8933166406454385,
+      2.1366083506348517,
+      4.394518809702991,
+      0.9514074366999432,
+      3.7975916689788005,
+      2.1441468354487547,
+      2.0745220246152694
+    ],
+    "scale": 1.0364939193440201
+  },
+  "gate_counts": {
+    "target": {
+      "logical_ops": {
+        "cx": 60,
+        "rz": 46,
+        "h": 30,
+        "barrier": 15,
+        "ry": 2,
+        "rx": 1
+      },
+      "basis_ops": {
+        "u": 79,
+        "cx": 60,
+        "barrier": 15
+      },
+      "basis_depth": 107
+    },
+    "learned": {
+      "logical_ops": {
+        "rx": 13,
+        "rz": 10,
+        "cx": 6,
+        "ry": 2
+      },
+      "basis_ops": {
+        "u": 25,
+        "cx": 6
+      },
+      "basis_depth": 20
+    }
+  },
+  "environment": {
+    "qiskit": "2.3.1",
+    "qiskit_aer": "0.17.2"
+  },
+  "protocol": "Exact density matrix; noise after u and cx gates; no measurement, readout, or shot noise; optimization_level=0",
+  "state_fidelity_reference": "Ideal original target circuit; no classical scaling applied to density matrices"
+}

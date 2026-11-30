@@ -1,0 +1,47 @@
+{
+  "date": "2026-11-30",
+  "platform": "Windows; Python 3.13.9; CPU",
+  "pytest": "30 passed; no skips",
+  "notebooks_schema_and_syntax": 6,
+  "tutorial_execution": "Both languages; sequential Python cells with stdout and Matplotlib capture; no external Jupyter kernel or UI validation",
+  "original_files_verified": 5,
+  "paper_figures_verified": 18,
+  "training_runs_verified": [
+    {
+      "path": "results/reference/two_qubit_d15",
+      "loss": 0.028986055520531673,
+      "test_fidelity_mean": 0.9566689541232413,
+      "scale": 1.0364939193440201
+    },
+    {
+      "path": "results/reference/two_qubit_d4",
+      "loss": 0.032399467079474914,
+      "test_fidelity_mean": 0.9860401118881061,
+      "scale": 0.9816771072963199
+    }
+  ],
+  "noise_runs_verified": [
+    {
+      "path": "results/reference/noise_three_qubit_d1",
+      "density_matrices": 10,
+      "ideal_learned_state_fidelity": 0.6966705261465945
+    },
+    {
+      "path": "results/reference/noise_three_qubit_d5",
+      "density_matrices": 10,
+      "ideal_learned_state_fidelity": 0.4197096029326246
+    },
+    {
+      "path": "results/reference/noise_two_qubit_d15",
+      "density_matrices": 10,
+      "ideal_learned_state_fidelity": 0.9296259848336634
+    }
+  ],
+  "data_export": "10 legacy CSV files verified against saved states and regenerated targets",
+  "yaml": "Citation and workflow parse successfully; not full CFF schema validation",
+  "editable_install": "Passed using workspace virtual environment and preinstalled scientific dependencies",
+  "hosted_ci": "Not run",
+  "github_publication": "Not performed",
+  "full_paper_figure_reproduction": "Not established",
+  "markdown_local_links": "all resolved"
+}

@@ -1,0 +1,94 @@
+{
+  "config": {
+    "steps": 15,
+    "delta": 0.1,
+    "depth": 3,
+    "samples": 200,
+    "test_samples": 101,
+    "restarts": 3,
+    "maxiter": 1000,
+    "maxfun": 10000,
+    "seed": 0,
+    "entangler_policy": "unitary_phase"
+  },
+  "environment": {
+    "python": "3.13.9",
+    "numpy": "2.3.5",
+    "scipy": "1.16.3"
+  },
+  "target_names": [
+    "Z0",
+    "Ztot",
+    "Xtot",
+    "Ytot",
+    "Q"
+  ],
+  "weights": [
+    10.0,
+    2.0,
+    2.0,
+    2.0,
+    4.0
+  ],
+  "initial_loss": 17.15303447822618,
+  "loss": 0.028986055520531673,
+  "scale": 1.0364939193440201,
+  "optimizer_success": true,
+  "optimizer_message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+  "train_mse_per_target": [
+    0.0017870811910840965,
+    0.0015869512030852989,
+    0.001791063078721141,
+    0.00048706410630988987,
+    0.0008462717083645131
+  ],
+  "test_mse_per_target": [
+    0.0016791589003304556,
+    0.0015768929919975588,
+    0.0017988996502591283,
+    0.0004523512668096511,
+    0.0008409871581798696
+  ],
+  "test_weighted_loss": 0.027811825454156714,
+  "test_raw_mse_per_target": [
+    0.0019134814268386908,
+    0.0029837216662484544,
+    0.001946100890902586,
+    0.001627004103256941,
+    0.0010446735412050466
+  ],
+  "test_state_fidelity_mean": 0.9566689541232413,
+  "test_state_fidelity_min": 0.9282443674537593,
+  "test_state_norm_min": 0.9999999999999994,
+  "test_state_norm_max": 1.0,
+  "gradient_scaled_error": 6.0500005005792445e-09,
+  "elapsed_seconds": 0.49404540000250563,
+  "training_method": "analytic adjoint gradient + L-BFGS-B; differs from paper Nelder-Mead",
+  "target_convention": "q0 is LSB; original d.ipynb data converted consistently by SWAP",
+  "history": [
+    {
+      "restart": 1,
+      "loss": 0.02898605552056869,
+      "nfev": 146,
+      "seconds": 0.1606651000038255,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "restart": 2,
+      "loss": 0.5929147539681039,
+      "nfev": 140,
+      "seconds": 0.08843049999995856,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    },
+    {
+      "restart": 3,
+      "loss": 0.028986055520531673,
+      "nfev": 128,
+      "seconds": 0.14461369999480667,
+      "success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH"
+    }
+  ]
+}

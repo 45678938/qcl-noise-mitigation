@@ -1,0 +1,7 @@
+{
+  "steps": 4,
+  "samples": 200,
+  "delta": 0.1,
+  "convention": "LSB q0 matches d.ipynb MSB site 1 after explicit SWAP",
+  "legacy_filenames": "data215 prefix retained for compatibility; actual steps are recorded here"
+}

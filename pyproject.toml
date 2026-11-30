@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qcl-noise-mitigation"
+version = "0.1.0"
+description = "Quantum circuit learning and noise benchmarks for small spin-chain simulations"
+readme = "README.md"
+requires-python = ">=3.11"
+authors = [{name = "Wenlong Zhao"}]
+dependencies = ["numpy>=1.26", "scipy>=1.11", "matplotlib>=3.8", "threadpoolctl>=3"]
+
+[project.optional-dependencies]
+noise = ["qiskit>=2.0", "qiskit-aer>=0.17"]
+notebooks = ["jupyterlab>=4", "nbformat>=5.9", "pandas>=2"]
+dev = ["pytest>=8", "nbformat>=5.9"]
+reference = ["qulacs>=0.6"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
+

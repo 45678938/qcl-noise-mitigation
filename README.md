@@ -2,7 +2,7 @@
 
 **Research code, paper figures, and reproducible two- and three-qubit experiments.**
 
-[中文说明](README.zh-CN.md) · [Paper](https://arxiv.org/abs/2604.27648v3) · [Figure gallery](docs/FIGURE_GALLERY.md) · [Reproduction guide](docs/REPRODUCIBILITY.md)
+[Paper](https://arxiv.org/abs/2604.27648v3) · [Figure gallery](docs/FIGURE_GALLERY.md) · [Reproduction guide](docs/REPRODUCIBILITY.md)
 
 Companion project for **Effective Noise Mitigation via Quantum Circuit Learning in Quantum Simulation of Integrable Spin Chains**, Wenlong Zhao, Yimeng Zhang, Yan Guo, Yufan Cui, Zhuohang Wang, and Rui-Dong Zhu, arXiv:2604.27648 (2026). The supplied PDF is version 3, with 12 pages and 18 figures; it is cited as a preprint.
 
